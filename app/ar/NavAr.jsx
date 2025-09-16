@@ -6,8 +6,8 @@ const NavAr = () => {
   return (
     <nav className="flex items-center justify-between">
       <Link href="/ar" className="flex items-center gap-2 font-semibold">
-        <Image src="/EARLY%25LATE.PNG" alt="Brand" width={32} height={32} className="rounded" />
-        <span>Brand</span>
+        <Image src="/EARLY_LATE-removebg-preview.png" alt="Brand" width={32} height={32} className="rounded" />
+        <span>W Brand</span>
       </Link>
       <div className="hidden md:flex items-center gap-8 text-sm">
         <Link href="#features" className="hover:opacity-80">المزايا</Link>

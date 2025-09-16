@@ -34,7 +34,7 @@ const StickyHeaderAr = () => (
 export default function RootLayout({ children }) {
   return (
     <html lang="ar" dir="rtl">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}>
+      <body className={` antialiased bg-background text-foreground`}>
         <StickyHeaderAr />
         <main className="min-h-dvh">
           <SmoothReveal />
