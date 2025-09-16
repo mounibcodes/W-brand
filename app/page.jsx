@@ -100,8 +100,8 @@ export default function Home() {
           <div className="mt-12 grid gap-6 md:grid-cols-4">
             {[
               { name: 'Starter Site', price: '$150', note: 'one‑time', cta: 'Request quote', href: '#cta', features: ['1‑3 pages', 'Mobile‑responsive', 'Contact form', 'Basic SEO setup'] },
-              { name: 'Business Site', price: '$500', note: 'one‑time', cta: 'Request quote', href: '#cta', features: ['Up to 8 pages', 'Blog setup', 'Integrations (CRM/forms)', 'On‑page SEO'] },
-              { name: 'E‑commerce', price: '$600', note: 'one‑time', cta: 'Request quote', href: '#cta', features: ['Product catalog', 'Checkout & payments', 'Inventory basics', 'Email capture'] },
+              { name: 'Business Site', price: '$200', note: 'one‑time', cta: 'Request quote', href: '#cta', features: ['Up to 8 pages', 'Blog setup', 'Integrations (CRM/forms)', 'On‑page SEO'] },
+              { name: 'E‑commerce', price: '$250', note: 'one‑time', cta: 'Request quote', href: '#cta', features: ['Product catalog', 'Checkout & payments', 'Inventory basics', 'Email capture'] },
               { name: 'Care Plan', price: '$79', note: '/mo', cta: 'Start care plan', href: '#cta', features: ['Hosting & updates', 'Analytics reports', 'Minor edits', 'Priority support'] },
             ].map((tier) => (
               <div key={tier.name} className="rounded-lg border border-white/10 p-6 bg-white/[0.02] flex flex-col hover:lift" data-reveal>

@@ -6,7 +6,7 @@ const Nav = () => {
   return (
     <nav className="flex items-center justify-between">
       <Link href="/" className="flex items-center gap-2 font-semibold">
-      brand
+      brandw
       </Link>
       <div className="hidden md:flex items-center gap-8 text-sm">
         <Link href="#features" className="hover:opacity-80">Features</Link>
